@@ -156,6 +156,15 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.025em;line-height:1.15;
 .edu-card h3{font-size:1.05rem;margin:8px 0 4px;letter-spacing:-.01em}
 .edu-card p{color:var(--muted);font-size:.92rem}
 
+/* referencias */
+.ref{position:relative;max-width:820px;padding:34px 34px 30px;border:1px solid var(--border);background:linear-gradient(160deg,var(--surface),var(--surface-2));border-radius:var(--radius)}
+.ref::before{content:"\201C";position:absolute;top:6px;left:22px;font-size:5rem;line-height:1;color:var(--accent);opacity:.35;font-family:Georgia,serif}
+.ref blockquote{position:relative;font-size:1.18rem;line-height:1.6;color:var(--text);font-weight:500;letter-spacing:-.01em;padding-top:18px}
+.ref-by{display:flex;align-items:center;gap:14px;margin-top:22px}
+.ref-av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;font-weight:700;font-size:.9rem}
+.ref-by b{display:block;font-size:.98rem}
+.ref-by span{color:var(--muted);font-size:.88rem}
+.ref-foot{margin-top:18px;color:var(--faint);font-size:.88rem}
 /* contacto */
 .contact-box{position:relative;text-align:center;padding:64px 28px;border:1px solid var(--border);border-radius:28px;background:linear-gradient(160deg,var(--surface),var(--surface-2));overflow:hidden}
 .contact-box::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--glow);filter:blur(90px);top:-220px;left:50%;transform:translateX(-50%)}
@@ -205,6 +214,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#formacion">Formación</a></li>
+        <li><a href="#referencias">Referencias</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
@@ -412,11 +422,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
 </section>
 
+<!-- REFERENCIAS -->
+<section id="referencias">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">05 · Referencias</div>
+      <h2>Lo que dicen de mi trabajo.</h2>
+    </div>
+    <figure class="ref reveal">
+      <blockquote>Se destacó por desarrollar herramientas de apoyo a la plataforma de electromovilidad y <strong>lideró y completó con éxito la migración del módulo de autenticación a Auth0</strong>.</blockquote>
+      <figcaption class="ref-by">
+        <div class="ref-av" aria-hidden="true">OP</div>
+        <div><b>Oscar Pérez Guerrero</b><span>Jefe de Operaciones TI en Dhemax (jun–nov 2026)</span></div>
+      </figcaption>
+      <p class="ref-foot">Carta de referencia laboral disponible a solicitud.</p>
+    </figure>
+  </div>
+</section>
+
 <!-- CONTACTO -->
 <section id="contacto">
   <div class="wrap">
     <div class="contact-box reveal">
-      <div class="kicker">05 · Contacto</div>
+      <div class="kicker">06 · Contacto</div>
       <h2>¿Trabajamos juntos?</h2>
       <p>Busco un equipo donde seguir creciendo como desarrollador. Escríbeme y coordinamos una conversación.</p>
       <div class="cta">
