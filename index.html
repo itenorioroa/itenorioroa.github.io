@@ -251,7 +251,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         </div>
 
         <div class="cta">
-          <a class="btn btn-primary" id="cvBtn" href="cv/CV_Ignacio_Tenorio_Full_Stack.pdf" download>
+          <a class="btn btn-primary" id="cvBtn" href="cv/Cv_Ignacio_Tenorio.pdf" download="Cv_Ignacio_Tenorio.pdf">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
             Descargar CV
           </a>
@@ -452,14 +452,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div class="sec-head">
       <div class="kicker">06 · Currículum</div>
       <h2>Mi CV.</h2>
-      <p>Cambia según el enfoque que elijas arriba. Puedes verlo aquí o descargarlo en PDF.</p>
+      <p>Puedes verlo aquí o descargarlo en PDF.</p>
     </div>
     <div class="cv-view">
-      <a id="cvOpen" href="cv/CV_Ignacio_Tenorio_Full_Stack.pdf" target="_blank" rel="noopener" title="Abrir el PDF">
+      <a id="cvOpen" href="cv/Cv_Ignacio_Tenorio.pdf" target="_blank" rel="noopener" title="Abrir el PDF">
         <img id="cvImg" src="cv/cv-full-stack.png" alt="Currículum de Ignacio Tenorio. Haz clic para abrir el PDF." loading="lazy">
       </a>
       <div class="cta">
-        <a class="btn btn-primary" id="cvBtn2" href="cv/CV_Ignacio_Tenorio_Full_Stack.pdf" download>Descargar CV (PDF)</a>
+        <a class="btn btn-primary" id="cvBtn2" href="cv/Cv_Ignacio_Tenorio.pdf" download="Cv_Ignacio_Tenorio.pdf">Descargar CV (PDF)</a>
       </div>
     </div>
   </div>
@@ -515,15 +515,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
   /* enfoque Full Stack / Datos */
   var copy={
-    fullstack:{title:'Desarrollador Full Stack.',lead:'Ingeniero Informático de la USM. Construyo aplicaciones empresariales con Angular, Python y FastAPI, y las conecto con datos, autenticación e IoT sobre AWS.',cv:'cv/CV_Ignacio_Tenorio_Full_Stack.pdf',img:'cv/cv-full-stack.png'},
-    datos:{title:'Datos y análisis.',lead:'Ingeniero Informático de la USM con certificado de Análisis de Datos de Google. Trabajo con SQL, PostgreSQL y Python: migro, limpio y proceso datos, y los llevo a paneles de monitoreo.',cv:'cv/CV_Ignacio_Tenorio_Analisis_de_Datos.pdf',img:'cv/cv-datos.png'}
+    fullstack:{title:'Desarrollador Full Stack.',lead:'Ingeniero Informático de la USM. Construyo aplicaciones empresariales con Angular, Python y FastAPI, y las conecto con datos, autenticación e IoT sobre AWS.'},
+    datos:{title:'Datos y análisis.',lead:'Ingeniero Informático de la USM con certificado de Análisis de Datos de Google. Trabajo con SQL, PostgreSQL y Python: migro, limpio y proceso datos, y los llevo a paneles de monitoreo.'}
   };
   function setMode(m){
     root.setAttribute('data-mode',m);
     document.getElementById('roleTitle').textContent=copy[m].title;
     document.getElementById('roleLead').textContent=copy[m].lead;
-    ['cvBtn','cvBtn2','cvOpen'].forEach(function(id){document.getElementById(id).setAttribute('href',copy[m].cv)});
-    document.getElementById('cvImg').src=copy[m].img;
     document.querySelectorAll('.role-switch button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===m)});
     var key=m==='fullstack'?'fs':'da';
     document.querySelectorAll('.chip[data-m]').forEach(function(c){c.classList.toggle('hl',c.dataset.m.split(' ').indexOf(key)>-1)});
